@@ -1,0 +1,7 @@
+1. A repetitive task I often had to do was renaming multiple files in a folder one by one. It took a lot of time and was boring.
+
+2. Python makes this task easier by using the "os" library. With just a few lines of code, all files can be renamed automatically within seconds.
+
+3. One new thing I learned is how functions make code reusable. I can define a function once and use it whenever I need the same operation.
+
+4. The overall benefit of this kind of automation is that it saves time, reduces errors, and lets IT professionals focus on more important and creative tasks instead of repeating small manual work.
